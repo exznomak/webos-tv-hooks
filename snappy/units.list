@@ -1,0 +1,8 @@
+com.webos.service.mycar.service
+alwaysready.service
+ai-inference-manager.service
+cups-lpd.socket
+dmost.service
+ninfod.service
+rdxd.service
+service-logger.service

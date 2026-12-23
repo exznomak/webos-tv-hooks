@@ -1,0 +1,9 @@
+/usr/bin/com.webos.app.voice
+/usr/sbin/lg.thinqai.adapter
+/usr/sbin/airessrvallocator
+/usr/sbin/performer
+/usr/sbin/nlpmanager
+/usr/sbin/amazon-alexa-adapter
+/usr/sbin/sportsalarm
+/var/palm/jail/amazon.alexa.adapter/usr/sbin/amazon-alexa-adapter
+/media/system/apps/usr/palm/applications/com.webos.app.voice/bin/com.webos.app.voice
